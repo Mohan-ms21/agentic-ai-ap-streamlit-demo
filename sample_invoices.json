@@ -1,0 +1,123 @@
+[
+  {
+    "invoice_id": "INV-1001",
+    "vendor": "Acme Supplies",
+    "amount": 842.25,
+    "currency": "USD",
+    "po": "PO-7781",
+    "status": "Processing",
+    "risk": 0.12,
+    "exception": {
+      "type": "QtyMismatch",
+      "line": 2,
+      "suggested_fix": "Adjust PO #7781 to qty=45"
+    },
+    "lines": [
+      {
+        "line": 1,
+        "sku": "PAPER-A4",
+        "qty": 50,
+        "unit_price": 3.2,
+        "gr": true
+      },
+      {
+        "line": 2,
+        "sku": "INK-XL",
+        "qty": 40,
+        "unit_price": 5.5,
+        "gr": true
+      }
+    ]
+  },
+  {
+    "invoice_id": "INV-1002",
+    "vendor": "ABC Marketing",
+    "amount": 1200.0,
+    "currency": "USD",
+    "po": "PO-7740",
+    "status": "Approved",
+    "risk": 0.05,
+    "exception": null,
+    "lines": [
+      {
+        "line": 1,
+        "sku": "BANNER-L",
+        "qty": 2,
+        "unit_price": 300.0,
+        "gr": true
+      },
+      {
+        "line": 2,
+        "sku": "FLYERS",
+        "qty": 1000,
+        "unit_price": 0.6,
+        "gr": true
+      }
+    ]
+  },
+  {
+    "invoice_id": "INV-1003",
+    "vendor": "Beta Logistics",
+    "amount": 9300.0,
+    "currency": "USD",
+    "po": "PO-7850",
+    "status": "On Hold",
+    "risk": 0.27,
+    "exception": {
+      "type": "MissingGR",
+      "line": 1,
+      "suggested_fix": "Request GR confirmation for PO #7850"
+    },
+    "lines": [
+      {
+        "line": 1,
+        "sku": "SHIP-FRT",
+        "qty": 1,
+        "unit_price": 9300.0,
+        "gr": false
+      }
+    ]
+  },
+  {
+    "invoice_id": "INV-1004",
+    "vendor": "Zeta Office",
+    "amount": 12540.0,
+    "currency": "USD",
+    "po": null,
+    "status": "Exception",
+    "risk": 0.33,
+    "exception": {
+      "type": "MissingPO",
+      "line": null,
+      "suggested_fix": "Link to existing PO or convert to non-PO flow"
+    },
+    "lines": [
+      {
+        "line": 1,
+        "sku": "CHAIR-ERG",
+        "qty": 6,
+        "unit_price": 2090.0,
+        "gr": true
+      }
+    ]
+  },
+  {
+    "invoice_id": "INV-1005",
+    "vendor": "Global Parts",
+    "amount": 740.0,
+    "currency": "USD",
+    "po": "PO-7790",
+    "status": "Paid",
+    "risk": 0.04,
+    "exception": null,
+    "lines": [
+      {
+        "line": 1,
+        "sku": "BOLT-10MM",
+        "qty": 200,
+        "unit_price": 3.7,
+        "gr": true
+      }
+    ]
+  }
+]
